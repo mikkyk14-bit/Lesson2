@@ -1,17 +1,15 @@
 name: workflow overview
-
 on:
   workflow_dispatch:
-
 jobs:
   my_self-hosted_job:
     name: my self hosted job
-    runs-on: self-hosted, macOs, ARM64)
+    runs-on: self-hosted
     steps:
       - name: step in a self-hosted runner
         id: selfHostedId
-        shell: sbash
-        run:
+        shell: bash
+        run:  |
           echo this is a multiline comment
           echo and this job has been executed from my self-hosted runner   
   a_simple_job:
@@ -25,3 +23,4 @@ jobs:
         id: shellstep
         shell: python
         run: print("this step is using the python shell")
+        
