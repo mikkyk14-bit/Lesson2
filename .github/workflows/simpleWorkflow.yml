@@ -1,6 +1,9 @@
 name: workflow overview V2
 on:
   workflow_dispatch:
+  push:
+   branches: 
+    - main
 jobs:
   my_self-hosted_job:
     name: my self hosted job
