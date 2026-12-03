@@ -13,8 +13,7 @@ jobs:
         shell: sh
         run:
           echo this is a multiline comment
-          echo and this job has been executed from my self-hosted runner
-           
+          echo and this job has been executed from my self-hosted runner   
   a_simple_job:
     name: my simple job name
     runs-on: ubuntu-latest
