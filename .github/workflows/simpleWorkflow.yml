@@ -1,10 +1,10 @@
-name: workflow overview
+name: workflow overview V2
 on:
   workflow_dispatch:
 jobs:
   my_self-hosted_job:
     name: my self hosted job
-    runs-on: self-hosted
+    runs-on:  [self-hosted, macOS, ARM64]
     steps:
       - name: step in a self-hosted runner
         id: selfHostedId
